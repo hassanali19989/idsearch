@@ -1,0 +1,5 @@
+{
+  "name": "Employee ID Finder",
+  "description": "An application for employees to look up their employee ID using their full name. The system is presented in Arabic.",
+  "requestFramePermissions": []
+}
